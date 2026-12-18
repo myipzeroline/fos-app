@@ -67,3 +67,12 @@ dialog>img{height:80%;width:100%;object-fit:contain}
 .slideshow{touch-action:pan-y}.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;pointer-events:none}.hero-slide.is-active{opacity:1}.hero-slide img{width:100%;height:100%;object-fit:cover;object-position:center}.slideshow-caption{right:280px;pointer-events:none}.slide-explore{pointer-events:auto;display:inline-block;font-size:12px;margin-top:8px;border-bottom:1px solid #ffffff80;padding-bottom:6px}.slide-controls{position:absolute;z-index:2;right:36px;bottom:36px;display:flex;gap:8px;align-items:center;color:#fff}.slide-controls button{display:grid;place-items:center;min-width:44px;min-height:44px;padding:10px;border:1px solid #ffffff80;background:#1115;color:white}.slide-controls button:hover{background:#111b}.slide-controls button:disabled{opacity:.5;cursor:default}.slide-count{font-size:12px;letter-spacing:1.2px;font-variant-numeric:tabular-nums;margin-right:14px}.slide-count span{opacity:.7}
 @media(max-width:760px){.original-logo img{width:112px}.original-logo{padding:4px 6px}.slideshow-caption{left:20px;right:20px;bottom:95px}.slideshow-caption h1{font-size:34px}.slideshow-caption .eyebrow{font-size:8px;letter-spacing:1px}.slide-controls{bottom:20px;left:20px;right:20px}.slide-count{margin-right:auto}.hero-slide img{object-position:center}.opening-image.slideshow{min-height:440px}}
 @media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+
+/* Preserve original pixels: composite white matte in light mode; use original white brand in dark mode. */
+.original-logo{background:transparent;padding:0;position:relative;width:140px;height:60px;display:flex;align-items:center}
+.original-logo .logo-light{mix-blend-mode:multiply;width:140px;height:auto}
+.original-logo .logo-dark{display:none;width:140px;height:auto}
+[data-theme="dark"] .original-logo .logo-light{display:none}
+[data-theme="dark"] .original-logo .logo-dark{display:block}
+@media(max-width:760px){.original-logo{width:112px;height:50px}.original-logo .logo-light,.original-logo .logo-dark{width:112px}}
+@media print{[data-theme="dark"] .original-logo .logo-light{display:block}[data-theme="dark"] .original-logo .logo-dark{display:none}}

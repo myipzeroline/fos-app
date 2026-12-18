@@ -1,3 +1,4 @@
+import {HeroSlideshow} from '@/components/hero-slideshow';
 import {Photo} from '@/components/photo';
 import Link from 'next/link';
 import {Recognition, ProjectEnquiry, Expertise} from '@/components/company';
@@ -6,13 +7,7 @@ import data from '@/content/site.json';
 export default function Home() {
   const featured = ['103', '119', '123', '76'].map(id => data.projects.find(p => p.id === id)!);
   return <div className="architecture-home">
-    <section className="opening-project" aria-labelledby="home-title">
-      <Link href="/projects/76" className="opening-image" aria-label="Explore Mega Foodwalk">
-        <Photo sizes="100vw" loading="eager" src={data.hero[11]} alt="Mega Foodwalk — sweeping roof and landscaped public space" fetchPriority="high" />
-        <div className="opening-caption"><div><p className="eyebrow">SELECTED PROJECT / 01</p><h1 id="home-title">Mega Foodwalk</h1><p>Architecture · Thailand</p></div><span className="project-enter" aria-hidden="true">↗</span></div>
-      </Link>
-      <div className="opening-baseline"><span>FOUNDRY OF SPACE</span><span>ARCHITECTURE · INTERIOR · MASTER PLANNING</span><a href="#selected">SCROLL TO EXPLORE ↓</a></div>
-    </section>
+    <HeroSlideshow images={data.hero}/>
     <section className="section work-selection" id="selected">
       <div className="section-top"><div><p className="eyebrow">01 / PORTFOLIO</p><h2>Selected works</h2></div><Link className="text-link" href="/projects">View all projects ({data.projects.length}) ↗</Link></div>
       <div className="architectural-grid">{featured.map((p,i) => <Link className="architectural-project" href={'/projects/'+p.id} key={p.id}>

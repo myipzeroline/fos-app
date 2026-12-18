@@ -76,3 +76,4 @@ dialog>img{height:80%;width:100%;object-fit:contain}
 [data-theme="dark"] .original-logo .logo-dark{display:block}
 @media(max-width:760px){.original-logo{width:112px;height:50px}.original-logo .logo-light,.original-logo .logo-dark{width:112px}}
 @media print{[data-theme="dark"] .original-logo .logo-light{display:block}[data-theme="dark"] .original-logo .logo-dark{display:none}}
+.slideshow-caption h1{font-size:clamp(26px,3.3vw,52px);line-height:1.14;max-width:900px;letter-spacing:-.025em;text-wrap:balance}.slideshow-caption .eyebrow{max-width:750px}.related-projects{margin:90px 0 60px}.related-projects .section-top{border-top:1px solid var(--line);padding-top:28px}.related-projects .section-top h2{font-size:36px}@media(max-width:760px){.slideshow-caption h1{font-size:clamp(21px,5.8vw,32px)}.slideshow-caption .eyebrow{font-size:8px;line-height:1.6}.related-projects{margin:60px 0}.related-projects .section-top h2{font-size:28px}}

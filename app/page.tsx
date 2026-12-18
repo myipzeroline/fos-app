@@ -1,3 +1,4 @@
+import slides from '@/content/hero-slides.json';
 import {HeroSlideshow} from '@/components/hero-slideshow';
 import {Photo} from '@/components/photo';
 import Link from 'next/link';
@@ -7,7 +8,7 @@ import data from '@/content/site.json';
 export default function Home() {
   const featured = ['103', '119', '123', '76'].map(id => data.projects.find(p => p.id === id)!);
   return <div className="architecture-home">
-    <HeroSlideshow images={data.hero}/>
+    <HeroSlideshow slides={slides}/>
     <section className="section work-selection" id="selected">
       <div className="section-top"><div><p className="eyebrow">01 / PORTFOLIO</p><h2>Selected works</h2></div><Link className="text-link" href="/projects">View all projects ({data.projects.length}) ↗</Link></div>
       <div className="architectural-grid">{featured.map((p,i) => <Link className="architectural-project" href={'/projects/'+p.id} key={p.id}>

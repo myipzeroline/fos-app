@@ -1,0 +1,331 @@
+{
+  "source": "http://fos.co.th/",
+  "pages": [
+    {
+      "file": "about.php",
+      "bytes": 34624,
+      "articles": 0
+    },
+    {
+      "file": "contact.php",
+      "bytes": 14409,
+      "articles": 0
+    },
+    {
+      "file": "index.php",
+      "bytes": 22720,
+      "articles": 0
+    },
+    {
+      "file": "makakrai.php",
+      "bytes": 12364,
+      "articles": 0
+    },
+    {
+      "file": "news.php",
+      "bytes": 169931,
+      "articles": 92
+    },
+    {
+      "file": "press.php",
+      "bytes": 96589,
+      "articles": 22
+    },
+    {
+      "file": "project-detail.php_pjid=100",
+      "bytes": 29496,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=101",
+      "bytes": 31711,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=102",
+      "bytes": 38859,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=103",
+      "bytes": 32276,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=104",
+      "bytes": 34818,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=106",
+      "bytes": 19483,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=107",
+      "bytes": 19614,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=109",
+      "bytes": 24043,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=110",
+      "bytes": 23385,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=111",
+      "bytes": 23946,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=112",
+      "bytes": 21446,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=113",
+      "bytes": 20633,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=114",
+      "bytes": 19138,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=115",
+      "bytes": 25028,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=116",
+      "bytes": 20366,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=117",
+      "bytes": 30939,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=119",
+      "bytes": 32934,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=121",
+      "bytes": 24624,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=122",
+      "bytes": 20905,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=123",
+      "bytes": 19767,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=35",
+      "bytes": 22542,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=42",
+      "bytes": 26586,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=43",
+      "bytes": 30061,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=45",
+      "bytes": 17469,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=47",
+      "bytes": 20964,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=48",
+      "bytes": 32727,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=49",
+      "bytes": 28178,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=50",
+      "bytes": 27195,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=55",
+      "bytes": 20165,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=61",
+      "bytes": 20561,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=62",
+      "bytes": 19670,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=64",
+      "bytes": 23734,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=66",
+      "bytes": 31165,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=67",
+      "bytes": 33346,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=68",
+      "bytes": 27833,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=69",
+      "bytes": 20947,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=70",
+      "bytes": 21070,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=71",
+      "bytes": 26367,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=72",
+      "bytes": 24255,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=73",
+      "bytes": 17131,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=74",
+      "bytes": 23701,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=75",
+      "bytes": 30871,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=76",
+      "bytes": 44118,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=77",
+      "bytes": 38754,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=79",
+      "bytes": 23099,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=80",
+      "bytes": 35077,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=83",
+      "bytes": 21342,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=85",
+      "bytes": 20138,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=86",
+      "bytes": 19024,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=87",
+      "bytes": 37469,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=88",
+      "bytes": 31017,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=89",
+      "bytes": 23627,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=91",
+      "bytes": 19974,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=92",
+      "bytes": 22325,
+      "articles": 0
+    },
+    {
+      "file": "project-detail.php_pjid=95",
+      "bytes": 21617,
+      "articles": 0
+    },
+    {
+      "file": "project.php",
+      "bytes": 59726,
+      "articles": 0
+    },
+    {
+      "file": "rinchai.php",
+      "bytes": 11250,
+      "articles": 0
+    },
+    {
+      "file": "service.php",
+      "bytes": 18630,
+      "articles": 0
+    },
+    {
+      "file": "widsara.php",
+      "bytes": 11537,
+      "articles": 0
+    }
+  ],
+  "assetCount": 1060
+}

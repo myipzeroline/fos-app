@@ -1,0 +1,453 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <!--=============== basic  ===============-->
+    <meta charset="UTF-8">
+    <title>FOS - FOUNDRY OF SPACE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="index, follow"/>
+    <meta name="keywords" content="FOS, Foundry of Space"/>
+    <meta name="author" content="Foundry of Space Co.,Ltd."/>
+    <meta name="description" content="Foundry of Space (FOS) is an architecture, design, planning and consulting firm based in Bangkok, Thailand."/>
+    <!--=============== css  ===============-->	
+    <link type="text/css" rel="stylesheet" href="css/reset.css">
+    <link type="text/css" rel="stylesheet" href="css/plugins.css">
+    <link type="text/css" rel="stylesheet" href="css/style.css">
+    <!--=============== favicons ===============-->
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <style type="text/css">
+    section {
+    float: left;
+    width: 100%;
+    position: relative;
+    padding: 0px 0;
+    overflow: hidden;
+}
+    </style>
+</head>
+<body>
+    <!-- loader -->
+    <div class="loader">
+        <div id="movingBallG">
+            <div class="movingBallLineG"></div>
+            <div id="movingBallG_1" class="movingBallG"></div>
+        </div>
+    </div>
+    <!-- loader end -->
+    <!--================= main start ================-->
+    <div id="main">
+        <!--=============== header ===============-->	
+                <header>
+            <!-- header-inner  -->
+            <div class="header-inner">
+                <!-- header logo -->
+                <div class="logo-holder">
+                    <a href="index.php"><img src="images/logo.png" alt=""></a>
+                </div>
+                <!-- header logo end -->
+                <!-- mobile nav button -->
+                <div class="nav-button-holder">
+                    <div class="nav-button vis-m"><span></span><span></span><span></span></div>
+                </div>
+                <!-- mobile nav button end -->
+                <!-- navigation  -->
+                <div class="nav-holder">
+                    <nav>
+                        <ul>
+                                                        <!-- <li><a href="index.php" >Home</a></li> -->
+                            <li><a href="project.php" >PROJECTS</a></li>
+                            <li><a href="about.php" >PRACTICE</a></li>
+                            <!-- <li><a href="service.php" >Services</a></li> -->
+                            <li><a href="news.php" >News</a></li>
+                            <li><a href="press.php" >Press</a></li>
+                            <li><a href="contact.php" >Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <!-- navigation  end -->
+            </div>
+            <!-- header-inner  end -->
+            <!-- share button  -->
+   <!--          <div class="show-share">
+             <span>Share</span>
+             <i class="fa fa-chain-broken"></i>            
+         </div> -->
+         <!-- share  end-->
+     </header>        <!--=============== wrapper ===============-->	
+        <div id="wrapper">
+            <!-- content-holder  -->
+            <div class="content-holder">
+                <!-- Page title -->
+                <div class="dynamic-title">DAEGU GOSAN PUBLIC LIBRARY</div>
+                <!-- Page title  end--> 
+                <!-- content  -->
+                <div class="content">
+                    <section class="parallax-section">
+                        <div class="parallax-inner">
+                            <div class="bg" data-bg="http://www.fos.co.th/img/?pic=daegu_01" data-top-bottom="transform: translateY(300px);" data-bottom-top="transform: translateY(-300px);"></div>
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="container">
+                            <div class="page-title">
+             
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- content end -->
+        <div class="content">
+                    <div class="container">
+                        <div class="row" style="float:left;padding-top:20px;">
+                <div class="col-md-12 " >
+                    <h2>DAEGU GOSAN PUBLIC LIBRARY</h2>
+                    <p style="padding-left:2px;">Daegu, South Korea</p>
+                </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="content">
+
+
+            <section>
+                <div class="container">
+
+                    <!--=============== portfolio holder ===============-->
+                    <div class="gallery-items   three-columns grid-small-pad lightgallery">
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_01.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_01.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_02.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_02.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_03.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_03.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_04_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_04_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_05_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_05_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_06_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_06_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_07_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_07_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_08_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_08_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_09_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_09_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_10_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_10_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_11_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_11_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_12_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_12_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_13_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_13_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_14_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_14_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/daegu_16_low_dpi.jpg" class="popup-image" data-sub-html="DAEGU GOSAN PUBLIC LIBRARY">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/daegu_16_low_dpi.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <!-- end gallery items -->               
+                    <div class="custom-inner-holder">
+                        <!-- 1 -->	
+                        <div class="custom-inner">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h3>Project details</h3>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3>DAEGU GOSAN PUBLIC LIBRARY</h3><br/><br/><br/><br/>
+
+                                    <p>
+                                        <table width="100%">
+                                            <tr>
+                                                <td align="left" width="17%" style="height:2em !important;font-size:15px;"><b>Location</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">Daegu, South Korea</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Program</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">Library</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Client</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">Daegu Metropolitan City</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Site area</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">2,080 sqm.</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Building area</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">3,100 sqm.</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Status</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">Competition , 2012</td>
+                                            </tr>
+                                        </table>
+                                    </p>
+
+                                    <p><p><strong>Role of a new library in the modern city of Daegu</strong><br /><br />
+Conventionally, the library is considered as a sanctuary of books where knowledge is kept permanently and inactively; sacred but uneasily accessible. The limited accessibility only for bookworms makes it far apart from today&rsquo;s society. This notion has even unprecedentedly been challenged by the evolution of the digital era where everyone can reach to the global pool of information from anywhere in the world.<br /><br />
+The proposed design of Daegu Gosan Public Library in this complex circumstance aiming to achieve is not only to serve the fundamental practicality of a place where knowledge and various forms of information media are well preserved and openly shared in a more reachable fashion but also to provide a social platform where local and global events in the city can take place in order to reposition itself to be Daegu&rsquo;s most vibrant and dynamic contemporary venue.<br /><br />
+<strong>CONTENTS vs CONTEXT</strong><br /><br />
+The location of the site is surrounded by pleasant residential and green zones separated from the city center of Daegu. Our proposal makes the most of this advantage by seamlessly blend the internal and external spaces of the library with the urban fabric of the city block and the park in the North side. By lifting main programs (Main Hall, General Collection Room, Children Room) above the street level and also lowering Culture &amp; Lifelong Study and Service Spaces to underground, it extensively allows surrounding urban space to flow through the building&rsquo;s open courts and also public events held underneath to flow back out to the context. The courts then act as a communal agora able to accommodate a wide range of social and cultural events such as &lsquo;Preview In Daegu&rsquo;: Daegu&rsquo;s annual international textile fair, Daegu Street Motor Show, Daegu International Body painting Festival among many others.<br /><br />
+<strong>&lsquo;BOOK INFINITY LOOP&rsquo;</strong><br /><br />
+In conventional libraries, flexibility of collections is impractical due to their separated floors. Movement of users is only possible via circulation core. In many cases, their large flat floor plates have connection to the outside only at the area along the periphery, leaving the most area inside detached from their environments. It does not encourage a sense of social collectiveness in the community, particularly in the green zone of Daegu where the coexistence between people, community and nature being encouraged.<br /><br />
+Our proposed design strategy therefore aims to solve these problems in which it can be described in sequence: Loop-Intersection-Book Infinity Loop&nbsp;<br /><br />
+<strong>Loop</strong><br /><br />
+By narrowing down the typical large floor plate in conventional libraries into one long strip of connected categories and then encircle in a loop shape, the flexibility of collections is enhanced due to its continuity. The expansion or contraction of any categories can be accommodated by pushing next stacks forward or previous ones backward without having to relocate the otherwise excess items to next floors. Users can also move continuously on a single platform with ease of access to the whole collections without floor changing. As a result of the narrow floor loop, where necessary the natural light can get into the reading space along the entire length of the building periphery.<br /><br />
+<strong>Intersection</strong>&nbsp;<br /><br />
+In order to make the loop even more flexible and convenient for users to make the shortest way to find their items, twisting a loop into number 8 shape, flexibility of collections remains the same while users can &lsquo;warp&rsquo; between categories at the intersection. For instance, if a patron would need to find books in category 599 and 900, he or she can finish 599 and then &lsquo;warp&rsquo; to 900 via the intersection.<br /><br />
+<strong>&lsquo;BOOK INFINITY LOOP&rsquo;</strong>&nbsp;<br /><br />
+To complete full flexibility of collections and flow of users by lifting one side of the strip on top of the other, &lsquo;Book Infinity Loop&rsquo; then emerges.&nbsp;<br /><br />
+In doing so, it can prevent the overcrowding of users at the intersection while at the same time keep the main circulation flowing infinitely without interruptions. The way it works is similar to the road intersection where a fly-over is built in order to solve the congestion problem. To maintain the idea of shortcut between categories at the intersection, the floor of the upper strip is penetrated and a spiral staircase is inserted in order to reconnect vertically with the lower strip, becoming a &lsquo;warping&rsquo; space where patrons can jump over between 4 directions among the two levels.<br /><br />
+As a result of the infinity shape, naturally the spaces between outside (courtyards) and inside (library programs) of the building are intertwined, engendering a sense of social collectiveness among the users inside the library, the surrounding community and the city of Daegu as a whole.<br /><br />
+<strong>INFINITY LOOP = INFINITY LEARNING</strong><br /><br />
+The program distribution of the proposal is organized under the concept of &ldquo;infinity loop = infinity learning&rdquo; in which all public programs can be accessible by disabled and non-disabled alike.<br /><br />
+Thanks to the infinity loop shape that contains all the programs along its three-dimensional trajectory, the visual interactions amongst the programs in various levels and directions, from the basement to the top floor and from one end to the others, occur in unprecedented ways.<br /><br />
+<strong>STRUCTURAL CONCEPT</strong><br /><br />
+The principle of the building&rsquo;s structural system is inspired by the infinity shape. Essentially, the long strip of the loop is treated as a continuous rigid frame strengthened by the super trusses in an arched shape. This consequently allows the upper floors to be stacked upon the lower arches and cantilevered out extensively. The intricacy of the structure also articulates the concept of &lsquo;intertwining&rsquo; between the library and the context in a dramatic way. Its coexistence with the surrounding appears as if it was loosely stitched by a string of gigantic threads, hinting the flourishing relationship between Daegu and the textile industry.<br /><br />
+<strong>RENEWABLE ENERGY CONCEPT</strong><br /><br />
+To be in line with the city&rsquo;s campaign of the green buildings, particularly Solar Energy, the proposed design deploys the advanced technology of Building-integrated photovoltaic (BIPV), photovoltaic materials that are used on building facades. Photovoltaic glazing with light-diffuser translucent films are applied onto the entire surface of the Book Infinity Loop, producing energy as an ancillary source of electrical power to be used for lighting in the reading space. The translucent films also help diffuse the direct sun light and prevent glare from the outside, keeping the illumination of the interior more evenly distributed.&nbsp;</p><br />
+</p>
+                                                                        <div class="content-nav">
+                                        <ul>
+                                                                                            <li><a href="project-detail.php?pjid=49" class=" text-link">prev project</a></li>
+                                                                                                                                        <li><a href="project-detail.php?pjid=47" class=" text-link">next project</a></li>
+                                                                                    </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 1 -->
+                    </div>
+                    <!-- custom-link-holder  end -->
+                </div>
+            </section>
+        </div>
+        <!-- content end -->
+        <!-- content footer-->
+        <div class="height-emulator"></div>
+                            <footer class="content-footer">
+                        <!--  container  --> 
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <!-- Footer logo --> 
+                                    <div class="footer-item footer-logo">
+                                        <a href="index.php"><img src="images/footer-logo.png" alt=""></a>
+                                        <p>we believe our architecture is not only able to enhance 
+quality of built environment for people to inhabit, but also to inspire whoever works, plays, rests or has any kind of 
+experiences with our architecture.</p>
+                                    </div>
+                                    <!-- Footer logo end --> 
+                                </div>
+                                                    <div class="col-md-2">
+                                    <div class="footer-item">
+                                        <h4 class="text-link">follow</h4>
+                                        <ul>
+                                            <li><a href="https://facebook.com/foundryofspace" target="_blank">FACEBOOK</a></li>
+                                            <li><a href="https://instagram.com/foundryofspace" target="_blank">INSTAGRAM</a></li>
+                                            <!-- <li><a href="#">F : 66 [0] 2 619 5655</a></li> -->
+                                            <!-- <li><a href="#">M :66 [0] 85 901 0550</a></li> -->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Footer info --> 
+                                <div class="col-md-2">
+                                    <div class="footer-item">
+                                        <h4 class="text-link">Call</h4>
+                                        <ul>
+                                            <li><a href="#">T : +66 [0] 2 619 5656</a></li>
+                                            <!-- <li><a href="#">F : 66 [0] 2 619 5655</a></li> -->
+                                            <!-- <li><a href="#">M :66 [0] 85 901 0550</a></li> -->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Footer info end--> 
+                                <!-- Footer info --> 
+                                <div class="col-md-2">
+                                    <div class="footer-item">
+                                        <h4 class="text-link">Write</h4>
+                                        <ul>
+                                            <li><a href="#">www.fos.co.th</a></li>
+                                            <li><a href="mailto:office@fos.co.th">office@fos.co.th</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Footer info-->
+                                <!-- Footer info end--> 
+                                <div class="col-md-2">
+                                    <div class="footer-item">
+                                        <h4 class="text-link">Visit</h4>
+                                        <ul>
+                                            <li><span>87/2 SOI PHAHOLYOTHIN 5,<br/>Phaholyothin RD., <br/>Phayathai, <br/>Bangkok 10400 <br/>Thailand</span></li>
+                                            <li> <a href="fos_map.jpg" target="_blank">View on map</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Footer info end--> 
+                            </div>
+                            <!-- Footer copyright -->
+                            <div class="row">
+                                <div class="col-md-4"></div>
+                                <div class="col-md-8">
+                                    <div class="footer-wrap">
+                                        <span class="copyright">  &#169; FOS.CO.TH  2026.  All rights reserved.  
+                                        </span>
+                                        <span class="to-top">To Top</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Footer copyright end -->
+                        </div>
+                        <!--  container  end --> 
+                        <!-- Hover animation  -->
+                       <!--  <canvas class="particular"></canvas> -->
+                        <!-- Hover animation  end -->
+                    </footer>        <!-- content footer end -->
+        <!-- share  -->
+                            <div class="share-inner">
+                        <div class="share-container  isShare"  data-share="['facebook','googleplus','twitter','linkedin']"></div>
+                        <div class="close-share"></div>
+                    </div>        <!-- share end -->
+    </div>
+    <!-- content-holder  end-->
+</div>
+<!-- wrapper end -->
+<!-- Fixed footer -->
+<!-- Fixed footer end-->
+</div>
+<!-- Main end -->
+<!--=============== scripts  ===============-->
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plugins.js"></script>
+<script type="text/javascript" src="js/scripts.js"></script>
+</body>
+</html>

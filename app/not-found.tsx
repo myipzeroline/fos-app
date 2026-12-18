@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <div className="section"><p>404 / NOT FOUND</p><h1>A different direction.</h1><Link href="/projects">Explore our projects ↗</Link></div>}

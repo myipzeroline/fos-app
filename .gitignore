@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.DS_Store
+*.tsbuildinfo
+.codebase-memory/
+artifacts/
+
+# Exclude Markdown at every directory level
+*.[mM][dD]
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key

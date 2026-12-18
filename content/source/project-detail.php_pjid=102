@@ -1,0 +1,545 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <!--=============== basic  ===============-->
+    <meta charset="UTF-8">
+    <title>FOS - FOUNDRY OF SPACE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="index, follow"/>
+    <meta name="keywords" content="FOS, Foundry of Space"/>
+    <meta name="author" content="Foundry of Space Co.,Ltd."/>
+    <meta name="description" content="Foundry of Space (FOS) is an architecture, design, planning and consulting firm based in Bangkok, Thailand."/>
+    <!--=============== css  ===============-->	
+    <link type="text/css" rel="stylesheet" href="css/reset.css">
+    <link type="text/css" rel="stylesheet" href="css/plugins.css">
+    <link type="text/css" rel="stylesheet" href="css/style.css">
+    <!--=============== favicons ===============-->
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <style type="text/css">
+    section {
+    float: left;
+    width: 100%;
+    position: relative;
+    padding: 0px 0;
+    overflow: hidden;
+}
+    </style>
+</head>
+<body>
+    <!-- loader -->
+    <div class="loader">
+        <div id="movingBallG">
+            <div class="movingBallLineG"></div>
+            <div id="movingBallG_1" class="movingBallG"></div>
+        </div>
+    </div>
+    <!-- loader end -->
+    <!--================= main start ================-->
+    <div id="main">
+        <!--=============== header ===============-->	
+                <header>
+            <!-- header-inner  -->
+            <div class="header-inner">
+                <!-- header logo -->
+                <div class="logo-holder">
+                    <a href="index.php"><img src="images/logo.png" alt=""></a>
+                </div>
+                <!-- header logo end -->
+                <!-- mobile nav button -->
+                <div class="nav-button-holder">
+                    <div class="nav-button vis-m"><span></span><span></span><span></span></div>
+                </div>
+                <!-- mobile nav button end -->
+                <!-- navigation  -->
+                <div class="nav-holder">
+                    <nav>
+                        <ul>
+                                                        <!-- <li><a href="index.php" >Home</a></li> -->
+                            <li><a href="project.php" >PROJECTS</a></li>
+                            <li><a href="about.php" >PRACTICE</a></li>
+                            <!-- <li><a href="service.php" >Services</a></li> -->
+                            <li><a href="news.php" >News</a></li>
+                            <li><a href="press.php" >Press</a></li>
+                            <li><a href="contact.php" >Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <!-- navigation  end -->
+            </div>
+            <!-- header-inner  end -->
+            <!-- share button  -->
+   <!--          <div class="show-share">
+             <span>Share</span>
+             <i class="fa fa-chain-broken"></i>            
+         </div> -->
+         <!-- share  end-->
+     </header>        <!--=============== wrapper ===============-->	
+        <div id="wrapper">
+            <!-- content-holder  -->
+            <div class="content-holder">
+                <!-- Page title -->
+                <div class="dynamic-title">ERAWAN BANGKOK INTERIOR RENOVATION</div>
+                <!-- Page title  end--> 
+                <!-- content  -->
+                <div class="content">
+                    <section class="parallax-section">
+                        <div class="parallax-inner">
+                            <div class="bg" data-bg="http://www.fos.co.th/img/?pic=erawan_147_b_lowres_low" data-top-bottom="transform: translateY(300px);" data-bottom-top="transform: translateY(-300px);"></div>
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="container">
+                            <div class="page-title">
+             
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- content end -->
+        <div class="content">
+                    <div class="container">
+                        <div class="row" style="float:left;padding-top:20px;">
+                <div class="col-md-12 " >
+                    <h2>ERAWAN BANGKOK INTERIOR RENOVATION</h2>
+                    <p style="padding-left:2px;">Bangkok, Thailand</p>
+                </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="content">
+
+
+            <section>
+                <div class="container">
+
+                    <!--=============== portfolio holder ===============-->
+                    <div class="gallery-items   three-columns grid-small-pad lightgallery">
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_147_b_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_147_b_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_141_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_141_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_154_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_154_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_169_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_169_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_126_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_126_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_137_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_137_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_167_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_167_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_109_b_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_109_b_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_101_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_101_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_102_lowres.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_102_lowres.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_105_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_105_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id07_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id07_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id08_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id08_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id09_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id09_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id10_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id10_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id11_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id11_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_184_lowres_low.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_184_lowres_low.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id14_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id14_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id15_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id15_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id16_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id16_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id17_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id17_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/eb_id18_low_res.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/eb_id18_low_res.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_existing06__bw.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_existing06__bw.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                                                   <div class="gallery-item">
+                            <div class="grid-item-holder">
+                                <div class="box-item">
+                                    <a data-src="http://www.fos.co.th/img/erawan_existing07_bw.jpg" class="popup-image" data-sub-html="ERAWAN BANGKOK INTERIOR RENOVATION">
+                                        <span class="overlay"></span> 
+                                        <img  src="http://www.fos.co.th/img/erawan_existing07_bw.jpg"   alt="" title="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <!-- end gallery items -->               
+                    <div class="custom-inner-holder">
+                        <!-- 1 -->	
+                        <div class="custom-inner">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h3>Project details</h3>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3>ERAWAN BANGKOK INTERIOR RENOVATION</h3><br/><br/><br/><br/>
+
+                                    <p>
+                                        <table width="100%">
+                                            <tr>
+                                                <td align="left" width="17%" style="height:2em !important;font-size:15px;"><b>Location</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">Bangkok, Thailand</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Program</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">Retail Interior</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Client</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">The Erawan Group</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Site area</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">N/A</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Building area</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">12,000 sqm.</td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>Status</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;"><b>:</b></td>
+                                                <td align="left" style="height:2em !important;font-size:15px;">Completed, 2023</td>
+                                            </tr>
+                                        </table>
+                                    </p>
+
+                                    <p><p><strong>The holistic legacy of Erawan Bangkok, Grand Hyatt Erawan and the Erawan Shrine</strong></p><br />
+<br />
+<p>The outstanding character of Erawan Bangkok&rsquo;s Thai post-modern architecture and the uniquely exquisite decoration of the whole complex engender a great amount of inspiration not only because it has been completely different from the neighbouring buildings in the area in which such a great stature is intended to be kept that way, but its legacy also holds even greater potential to be modernised in a very innovative, exciting and respectful ways.</p><br />
+<br />
+<p>Therefore, the main idea of the renovation design of the project is to preserve, promote, emphasize, enrich and, at the same time, create new experiences that have never been seen before in which it is spiritually based on the original legacy, rather than adopting a radical change or a complete replacement for an extraneous new language.</p><br />
+<br />
+<p>Consequently, its unique architectural techniques of <strong><em>multiplication of corners</em></strong> and <strong><em>repetition of ornaments</em></strong> in various scales become the starting point of the design conceptualisation.&nbsp;</p><br />
+<br />
+<p>The physical appearance is a metaphor of the result obtained from the crystallization process of the crystal, which is caused by the basic shape gradually breaking down repeatedly, spreading out to form a large, intricate, ornate three-dimensional pattern. And with the nature of the shape that is angled or recessed back and forth in different directions, it causes extra effects with the light that hits its surfaces. This is similar to <strong><em>multiplication</em></strong> and <strong><em>repetition</em></strong> techniques of the form and space of the original building.</p><br />
+<br />
+<p>As a result, the concept of <strong><em>&ldquo;crystallisation&rdquo;</em></strong> was born and then used as the main idea in the renovation design of the Erawan Bangkok project. The concept is applied in every part of the design aspect, including architecture, interior, landscape, lighting and graphic designs throughout the building.<br /><br />
+Regarding the facade renovation design, almost all the original features of traditional Thai architectural elements and clear glass windows are preserved with the intention of preserving the building&#39;s original architectural heritage as much as possible. There is only one exception, in which the glass windows on the first floor facing Ploenchit Road are pushed back inside to create a semi-outdoor al fresco terrace for the restaurants for&nbsp;<strong>&rdquo;social interaction&rdquo; between customers in the building and people on the street level and on the elevated walkway underneath the skytrain.</strong></p><br />
+<br />
+<p>The glass windows, over the years, had been treated as a backdrop for advertising, being closed out randomly in an unharmonious way. While many of these windows had been left in darkness, unoccupied and neglected for many years. As a result, the building lacked unity and lost its original character. It also lacked liveliness and communication with the immediate context.<br /><br />
+Our solution is firstly to remove solid advertising boards from all the glass windows. Then the pearl white sculptural&nbsp;<strong>&ldquo;crystal modules&rdquo;&nbsp;</strong>are installed in modular system behind all the glass windows, creating&nbsp;<strong>a dual effect of being a site-specific sculptural and architectural feature simultaneously</strong>. Its duality can also be experienced from exterior and interior. From outside, it unifies all aspects of the facade together and symbolizes a new era of the building. At the same time, it acts as an elegantly homogenous background for the Erawan Shrine.<br /><br />
+From inside, with the natural light coming in and preprogrammed artificial light coming up, the crystal modules cast shadows that are intricate and poetic all along the bay windows. Moreover, the crystal modules are easily assembled and disassembled thanks to the in-depth attention to joinery design and modular system. This allows a great deal of flexibility for future events such as art installations, performances and promotional activities or any kind of events aimed at engaging public communication.</p><br />
+<br />
+<p>About the interior design, not only the plans are reorganised, including entrance relocation, leasable area readjustment and common area redecoration, but a central five-storey atrium is also renovated entirely with a new design concept of crystallisation. In collaboration with Hui Team Design,&nbsp;<strong>a multimedia mobile art is created and fills the full height of the atrium space.</strong>&nbsp;Inspired by natural phenomena in the weather of three different seasons in Thailand, the first art work that Hui Team Design create is&nbsp;<strong>&ldquo;Rainy Season&rdquo;</strong>, simulating the immersive atmosphere through colour-changing hanging clouds, crystal raindrops, moving images, light and sound effects.&nbsp;<strong>The aim of the convergence between interior design and multimedia art installation is</strong>&nbsp;<strong>to create a new experience inside the shopping center where the boundary between art and commercial spaces is intentionally blurred.</strong><br /><br />
+Since the beginning of Erawan Bangkok over thirty years ago, this has been the most extensive renovation in its history. With the design concept and the integration between art and architecture, it delivers a solution to the ongoing shopping mall competition in the market of Bangkok, especially in the context of Ratchaprasong district (Physical Competitors) and online competitors alike.<br /><br />
+At the same time, what has been carefully maintained are the unique character and charm of Erawan Bangkok building that has stemmed from a rich story of its own origin of Thai Postmodern architecture and the strong connection with the physical and spiritual contexts of the Erawan Shrine.&nbsp;<strong>Together with newly created design dialogues of both exterior and interior,</strong>&nbsp;<strong>holistically they bring the building closer than ever to the public realm.</strong></p><br />
+<br />
+<p>Credits<br /><br />
+<span style="color:rgb(0, 0, 0)">Lighting Design&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span style="color:rgb(0, 0, 0)">: Withlight</span><br /><br />
+<span style="color:rgb(5, 5, 5)">Multimedia Installation Art&nbsp; &nbsp; : HUI Team Design<br /><br />
+Photo Credits&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;: Beer Singnoi</span></p><br />
+</p>
+                                                                        <div class="content-nav">
+                                        <ul>
+                                                                                            <li><a href="project-detail.php?pjid=103" class=" text-link">prev project</a></li>
+                                                                                                                                        <li><a href="project-detail.php?pjid=101" class=" text-link">next project</a></li>
+                                                                                    </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 1 -->
+                    </div>
+                    <!-- custom-link-holder  end -->
+                </div>
+            </section>
+        </div>
+        <!-- content end -->
+        <!-- content footer-->
+        <div class="height-emulator"></div>
+                            <footer class="content-footer">
+                        <!--  container  --> 
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <!-- Footer logo --> 
+                                    <div class="footer-item footer-logo">
+                                        <a href="index.php"><img src="images/footer-logo.png" alt=""></a>
+                                        <p>we believe our architecture is not only able to enhance 
+quality of built environment for people to inhabit, but also to inspire whoever works, plays, rests or has any kind of 
+experiences with our architecture.</p>
+                                    </div>
+                                    <!-- Footer logo end --> 
+                                </div>
+                                                    <div class="col-md-2">
+                                    <div class="footer-item">
+                                        <h4 class="text-link">follow</h4>
+                                        <ul>
+                                            <li><a href="https://facebook.com/foundryofspace" target="_blank">FACEBOOK</a></li>
+                                            <li><a href="https://instagram.com/foundryofspace" target="_blank">INSTAGRAM</a></li>
+                                            <!-- <li><a href="#">F : 66 [0] 2 619 5655</a></li> -->
+                                            <!-- <li><a href="#">M :66 [0] 85 901 0550</a></li> -->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Footer info --> 
+                                <div class="col-md-2">
+                                    <div class="footer-item">
+                                        <h4 class="text-link">Call</h4>
+                                        <ul>
+                                            <li><a href="#">T : +66 [0] 2 619 5656</a></li>
+                                            <!-- <li><a href="#">F : 66 [0] 2 619 5655</a></li> -->
+                                            <!-- <li><a href="#">M :66 [0] 85 901 0550</a></li> -->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Footer info end--> 
+                                <!-- Footer info --> 
+                                <div class="col-md-2">
+                                    <div class="footer-item">
+                                        <h4 class="text-link">Write</h4>
+                                        <ul>
+                                            <li><a href="#">www.fos.co.th</a></li>
+                                            <li><a href="mailto:office@fos.co.th">office@fos.co.th</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Footer info-->
+                                <!-- Footer info end--> 
+                                <div class="col-md-2">
+                                    <div class="footer-item">
+                                        <h4 class="text-link">Visit</h4>
+                                        <ul>
+                                            <li><span>87/2 SOI PHAHOLYOTHIN 5,<br/>Phaholyothin RD., <br/>Phayathai, <br/>Bangkok 10400 <br/>Thailand</span></li>
+                                            <li> <a href="fos_map.jpg" target="_blank">View on map</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Footer info end--> 
+                            </div>
+                            <!-- Footer copyright -->
+                            <div class="row">
+                                <div class="col-md-4"></div>
+                                <div class="col-md-8">
+                                    <div class="footer-wrap">
+                                        <span class="copyright">  &#169; FOS.CO.TH  2026.  All rights reserved.  
+                                        </span>
+                                        <span class="to-top">To Top</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Footer copyright end -->
+                        </div>
+                        <!--  container  end --> 
+                        <!-- Hover animation  -->
+                       <!--  <canvas class="particular"></canvas> -->
+                        <!-- Hover animation  end -->
+                    </footer>        <!-- content footer end -->
+        <!-- share  -->
+                            <div class="share-inner">
+                        <div class="share-container  isShare"  data-share="['facebook','googleplus','twitter','linkedin']"></div>
+                        <div class="close-share"></div>
+                    </div>        <!-- share end -->
+    </div>
+    <!-- content-holder  end-->
+</div>
+<!-- wrapper end -->
+<!-- Fixed footer -->
+<!-- Fixed footer end-->
+</div>
+<!-- Main end -->
+<!--=============== scripts  ===============-->
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/plugins.js"></script>
+<script type="text/javascript" src="js/scripts.js"></script>
+</body>
+</html>

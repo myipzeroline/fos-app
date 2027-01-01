@@ -1,0 +1,179 @@
+{
+  "home": {
+    "headline": "Inspiring. Inventive. Visionary.",
+    "intro": "We create spaces that enhance quality of life through architecture, interiors, and masterplans.",
+    "expertise": "Explore our areas of expertise across all scales.",
+    "about": "FOS: Foundry of Space is a multidisciplinary design practice dedicated to shaping meaningful built environments. Working across scales—from intimate interiors to comprehensive masterplans—we combine rigorous research, purposeful materiality, and clear spatial thinking to turn ambitious ideas into enduring places.",
+    "featured": [
+      "103",
+      "119",
+      "76",
+      "123",
+      "121"
+    ]
+  },
+  "about": {
+    "aboutTitle": "We create inventive, inspiring and joyful places for people to experience.",
+    "lead": "With our creative design approach, data-driven process, and a passionate team of architects and designers, we have completed prominent projects in Thailand and abroad since our inception in 2010.",
+    "paragraphs": [
+      "Foundry of Space [FOS] is a Bangkok-based design practice, specialising in architecture, interior and master planning. FOS’s expertise encompasses a wide range of building typologies and scales, comprising large-scale super-regional mall, community mall, hotel, resort, low-rise & high-rise residential condominium, apartment, office, sports & leisure, residential masterplan, and mixed-use masterplan.",
+      "FOS’s seminal projects include Mega Foodwalk, a multi-award-winning open-air shopping mall in greater Bangkok; Erawan Bangkok Mall Renovation, an exterior and interior makeover of a shopping mall at Thailand’s top destination in Bangkok; Future Park Exterior & Interior Renovation, a super-regional mall located in north Bangkok; Central Department Store at MEGAbangna, a 3-storey shopping store in greater Bangkok; IKEA Sukhumvit, the 1st IKEA city-centre store in Southeast Asia; Chewathai Kaset-Nawamin Highrise Condo, a 25-storey residential condo in Bangkok; KC Grande Resort & Spa Hillside, a finalist of World Architecture Festival (WAF) Awards in 2014, a 79-key resort on Chang Island in east coast of Thailand; Vanke Guangzhou Hua Di Wan Retail Podium, an open-air shopping mall podium in a mixed-use complex with four residential towers on top in Guangzhou, China, amongst many other completed projects.",
+      "FOS has received several international awards and recognitions, including World Architecture Festival (WAF), Architizer A+ Awards, Asia Pacific Property Awards, and featured in global media such as Archdaily, Architizer, Archello, Designboom, and many others."
+    ],
+    "belief": "We truly believe that places for a better future are not only where inventive practicality is achieved, but also inspirational and joyful experiences are fully embodied simultaneously.",
+    "aspire": "Enthusiastically driven by this positive belief, we aspire to create inventive, inspiring and joyful places for our better world.",
+    "principles": [
+      [
+        "We engender Inventiveness.",
+        "Based on extensive research and intensive analysis into and beyond the brief of each project, we are committed to creating inventive designs initiated by process-driven interpretations of natural as well as cultural phenomena found in the context of each project, resulting in the physicality of forms and spaces that can perform inventively and proficiently.",
+        "119"
+      ],
+      [
+        "We create Inspirational & Joyful Experiences.",
+        "By creating architecture as a narrative medium, we seek to reveal latent stories within each project to the world by transforming them into storytelling, atmospheric places that embody inspirational and joyful experiences for everyone to relish. Our goal is to create a powerful sense of place for every single project.",
+        "102"
+      ],
+      [
+        "We attain Practicality & Sustainability.",
+        "With our comprehensive experiences, we attain practicality and endeavour to achieve sustainability in each project. Since the very beginning, we closely communicate with our clients and consistently collaborate with all stakeholders to find coherent, effective solutions to complex problems and ever-increasing demands in our socially, culturally, technologically, and environmentally fast-changing world.",
+        "104"
+      ]
+    ],
+    "clientsIntro": "We have worked with visionary clients to turn ambitious briefs into inspiring projects.",
+    "clients": [
+      "Central Pattana PLC",
+      "Chodthanawat",
+      "CP Axtra",
+      "Future Park",
+      "Ikea",
+      "KE Land",
+      "Lotus's",
+      "Megabangna",
+      "PTT OR",
+      "Robinson",
+      "The Rest Village",
+      "True Digital Park"
+    ]
+  },
+  "disciplines": {
+    "intro": "We pioneer new spatial designs on all scales focused on how people move through, use and experience physical spaces.",
+    "summary": "From the tactile scale of a small room to the large scale of an urban quarter, FOS’s philosophy is vigorously implemented throughout the design process, rising from research, conceptualization, design development, construction towards completion.",
+    "sections": [
+      {
+        "name": "Architecture",
+        "copy": [
+          "FOS’s architecture strives to stimulate the constructive coexistence between new contents and its existing context. We believe our architecture is not only able to enhance quality of built environment for people to inhabit, but also to inspire whoever works, plays, rests or has any kind of experiences with our architecture.",
+          "FOS’s architectural projects include a wide variety of typology including residential, commercial retail, hotel & resort, office amongst others and range diversely from small private residences, to large-scale shopping complexes."
+        ],
+        "ids": [
+          "76",
+          "103",
+          "119"
+        ]
+      },
+      {
+        "name": "Interior",
+        "copy": [
+          "FOS’s interior design approach is focused on a continuation from architectural design concept. We truly believe in an idea in which outside and inside must be infused to each other, becoming a seamless journey as opposed to being separated entities.",
+          "The aim of FOS’s interior design is to deliver a unified experience of space throughout the entire project while at the same time pay full attention to elaborated details and practicality."
+        ],
+        "ids": [
+          "102",
+          "122",
+          "117"
+        ]
+      },
+      {
+        "name": "Masterplan",
+        "copy": [
+          "Through our in-depth research into physical and cultural contexts of each project, not only FOS’s masterplans attempt to resolve problems in existing condition, it also proposes inventive solutions where practicality and aesthetics are combined into a single whole.",
+          "Existing topography, vegetation, surrounding buildings, demographics, behavioral patterns, traffic flows, microclimate and other relevant factors are sources of study carried out in our coherent design process.",
+          "FOS-designed masterplans currently completed includes a 75-acre land development study at Mega Bangna, one of the largest retail complexes in Southeast Asia."
+        ],
+        "ids": [
+          "73",
+          "73",
+          "73"
+        ]
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Makakrai Suthadarat / Jay",
+      "slug": "makakrai",
+      "image": "/studio/makakrai.webp",
+      "role": "Founding Principal",
+      "profile": true
+    },
+    {
+      "name": "Widsara Suthadarat / Pat",
+      "slug": "widsara",
+      "image": "/studio/widsara.webp",
+      "role": "Co-Founder & Managing Director",
+      "profile": true
+    },
+    {
+      "name": "Marisa Jewvachdumrongkul",
+      "slug": "marisa",
+      "image": "/studio/marisa.webp",
+      "role": "Senior Architect",
+      "profile": false
+    },
+    {
+      "name": "Peera Teerittaveesin",
+      "slug": "peera",
+      "image": "/studio/peera.webp",
+      "role": "Senior Architect",
+      "profile": false
+    },
+    {
+      "name": "Teechin Navaklao",
+      "slug": "teechin",
+      "image": "/studio/teechin.webp",
+      "role": "Senior Architect",
+      "profile": false
+    },
+    {
+      "name": "Thirada Thitirutchanont",
+      "slug": "thirada",
+      "image": "/studio/thirada.webp",
+      "role": "Senior Architect",
+      "profile": false
+    },
+    {
+      "name": "Singha Ounsakul",
+      "slug": "singha",
+      "image": "/studio/singha.webp",
+      "role": "Senior Architect",
+      "profile": false
+    }
+  ],
+  "peopleTitle": "We are committed to shaping creative solutions for every project we take on.",
+  "jay": {
+    "degree": "B.Arch [Hons], M.Arch (AADRL) The Architectural Association School of Architecture, London",
+    "bio": [
+      "Makakrai Suthadarat received his Bachelor’s degree in Architecture with honours from Silpakorn University in 1999. He then worked as an architect in Architecture Division, Dublin City Council, the Republic of Ireland between 2000-2001. Subsequently he moved to London for postgraduate study at the Architectural Association School of Architecture: Design Research Lab [AADRL] for his Master's degree in Architecture and Urbanism.",
+      "After his graduation from the AA, he then joined Zaha Hadid Architects in London and worked on numerous projects, international competitions, masterplannings and furniture design between 2004-2006 including Aquatic Centre for London Olympic Games 2012, Nordpark Cable Railway Station in Innsbruck -Austria, Zaragoza Bridge Pavilion -Spain, New Eusko Tren Headquarters -Spain amongst other projects. While working for ZHA in London, he had been a journalist for several magazines focusing on architecture, art, design, and culture.",
+      "In 2010, he founded FOS (FOUNDRY OF SPACE); a Bangkok-based design company practicing architecture, interior, masterplanning, and other design-related fields.",
+      "He has been a visiting critic and lecturer at several universities including Silpakorn University, Chulalongkorn University, Kasetsart University, King Mongkut's Institute of Technology Ladkrabang, Bangkok University, and National University of Singapore.",
+      "Makakrai is a licensed professional architect in Thailand and a member of The Association of Siamese Architects (ASA)."
+    ]
+  },
+  "office": {
+    "images": [
+      "/studio/office-1.webp",
+      "/studio/office-2.webp",
+      "/studio/office-3.webp",
+      "/studio/office-4.webp",
+      "/studio/office-5.webp",
+      "/studio/office-6.webp",
+      "/studio/office-7.webp"
+    ],
+    "copy": [
+      "Nestled in the heart of Ari, one of Bangkok’s most vibrant and livable neighborhoods, our team works out of an urban oasis surrounded by our own spacious, leafy backyard and lush greenery—a setting that keeps us grounded, energized, and inspired.",
+      "For more than half a century, the building has been a quiet fixture of the neighborhood. Once a cosy two-storey home, it has found new life as a foundry of creativity—blending residential warmth with the practical needs of our everyday work through adaptive reuse.",
+      "Therefore, we constantly pass on the positive energy we draw every day from our inspiring workplace to every project we take on."
+    ]
+  }
+}

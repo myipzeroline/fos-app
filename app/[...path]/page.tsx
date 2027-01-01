@@ -1,17 +1,183 @@
-import {RelatedProjects} from '@/components/related-projects';
-import {pageMetadata} from '@/lib/page-metadata';
-import {Photo} from '@/components/photo';
-import {Recognition,ProjectEnquiry} from '@/components/company';
-import data from '@/content/site.json';import {notFound} from 'next/navigation';import Link from 'next/link';import {Gallery,Projects} from '@/components/interactive';
-const routes=['projects','practice','practice/services','contact','news','press',...data.projects.map(p=>'projects/'+p.id),...data.practice.people.map(p=>'practice/'+p.slug),...data.news.map(p=>'news/'+p.slug),...data.press.map(p=>'press/'+p.slug)];
-export function generateStaticParams(){return routes.map(p=>({path:p.split('/')}))}
-export const dynamicParams=false;
-const Prose=({html}:{html:string})=><div className="prose" dangerouslySetInnerHTML={{__html:html}}/>;
-export async function generateMetadata({params}:{params:Promise<{path:string[]}>}){const {path}=await params;return pageMetadata(path);}
-export default async function Page({params}:{params:Promise<{path:string[]}>}){const {path}=await params;const [section,id]=path;if(!routes.includes(path.join('/')))notFound();let body;let title=section;
-if(section==='projects'&&!id){title='Spaces for a better world.';body=<Projects projects={data.projects}/>}
-else if(section==='projects'){const p=data.projects.find(p=>p.id===id)!;title=p.title;body=<><p className="subtitle">{p.location} / {p.category}</p><Photo className="detail-hero" sizes="100vw" loading="eager" src={p.images[0]||p.image} alt={p.title}/><nav className="case-nav" aria-label="Project sections"><a href="#overview">Overview</a><a href="#gallery">Gallery</a><a href="#enquire">Enquire ↗</a></nav><div className="detail-copy" id="overview"><div><p className="eyebrow">PROJECT AT A GLANCE</p><dl>{p.facts.map(f=><div key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl></div><div><p className="eyebrow">DESIGN NARRATIVE & CREDITS</p><Prose html={p.html.replace(/^(\s*<br\s*\/?>)+/i,'')}/></div></div><section id="gallery"><h2 className="section-title">Spaces & details</h2><Gallery images={p.images} title={p.title}/></section><Recognition projectId={p.id}/><RelatedProjects projectId={p.id}/><div id="enquire"><ProjectEnquiry/></div><Link className="text-link" href="/projects">← All projects</Link></>}
-else if(section==='news'||section==='press'){const list=data[section];if(id){const n=list.find(n=>n.slug===id)!;title=n.title;body=<><p className="eyebrow">{n.date}</p><Prose html={n.html}/><Gallery images={n.images} title={n.title}/><Link href={'/'+section} className="text-link">← All {section}</Link></>}else{title=section==='news'?'Notes from the studio.':'In print. In conversation.';body=<div className="news-grid archive">{list.map(n=><Link href={'/'+section+'/'+n.slug} key={n.slug}><Photo src={n.images[0]} alt={n.title} loading="lazy"/><p className="eyebrow">{n.date||'PUBLICATION'}</p><h2>{n.title} ↗</h2></Link>)}</div>}}
-else if(section==='practice'){if(id==='services'){title='Our disciplines.';body=data.practice.services.map((html,i)=><section className="discipline" key={i}><Photo src={data.practice.disciplines[i]?.image} alt={data.practice.disciplines[i]?.title}/><Prose html={html}/></section>)}else if(id){const p=data.practice.people.find(p=>p.slug===id)!;title=p.title;body=<div className="discipline"><Photo src={p.image} alt={p.title}/><Prose html={p.html}/></div>}else{title='Foundry of Space.';body=<><div className="discipline" id="anchor1"><Photo src={data.practice.aboutImage} alt="FOS design practice"/><Prose html={data.practice.about}/></div><section id="anchor2"><h2 className="section-title">Architecture. And beyond.</h2><Prose html={data.practice.disciplinesIntro}/>{data.practice.disciplines.map(d=><div className="discipline" key={d.title}><Photo src={d.image} alt={d.title} loading="lazy"/><div><h2>{d.title}</h2><Prose html={d.html}/></div></div>)}</section><h2 id="anchor3" className="section-title">The people behind the spaces.</h2><div className="people-grid">{data.practice.people.filter(p=>p.listed).map(p=><Link href={'/practice/'+p.slug} key={p.slug}><Photo sizes="(max-width: 760px) 88vw, 42vw" src={p.image} alt={p.title} loading="lazy"/><h3>{p.title} ↗</h3></Link>)}</div><Recognition/><ProjectEnquiry/><h2 id="anchor4" className="section-title">Our everyday inspiration.</h2><Prose html={data.practice.office}/><Gallery images={data.practice.officeImages} title="FOS office"/></>}}
-else{title='Let’s make space.';body=<><ProjectEnquiry/><div className="contact-grid"><div><p className="eyebrow">NEW POSSIBILITIES START WITH A CONVERSATION</p><a className="contact-email" href="mailto:office@fos.co.th">office@fos.co.th ↗</a><p><a href="tel:+6626195656">{data.contact.phone}</a></p></div><div><h2>Visit our studio</h2><p>{data.contact.address}</p><a className="text-link" href={data.contact.map}>View location map ↗</a></div></div><div className="discipline"><Photo src={data.practice.officeImages[0]} alt="FOS office in Ari"/><div><h2>Join our team.</h2><p>For those who are interested in joining our team, please complete the application form and send with your CV and portfolio [max 10mb] to <a href="mailto:job@fos.co.th">job@fos.co.th</a>.</p><a className="text-link" href={data.contact.application} download>Download application form ↓</a></div></div></>}
-return <article className="page section"><p className="eyebrow">FOS / {section.toUpperCase()}</p><h1>{title}</h1>{body}</article>}
+import { RelatedProjects } from "@/components/related-projects";
+import { pageMetadata } from "@/lib/page-metadata";
+import { Photo } from "@/components/photo";
+import { Contact, NewsGrid } from "@/components/company";
+import { About, Disciplines, People, Profile } from "@/components/studio";
+import data from "@/content/site.json";
+import studio from "@/content/studio.json";
+import { notFound, permanentRedirect } from "next/navigation";
+import Link from "next/link";
+import { Gallery, Projects } from "@/components/interactive";
+import { classify } from "@/lib/portfolio";
+import { routes } from "@/lib/routes";
+
+export function generateStaticParams() {
+  return routes.map((p) => ({ path: p.split("/") }));
+}
+export const dynamicParams = false;
+type Props = { params: Promise<{ path: string[] }> };
+export async function generateMetadata({ params }: Props) {
+  const { path } = await params;
+  return pageMetadata(path);
+}
+
+function Narrative({ html }: { html: string }) {
+  const clean = html
+    .replace(/^(\s*<br\s*\/?>)+/i, "")
+    .replace(/(<br\s*\/?>\s*)+$/i, "")
+    .trim()
+    .replace(/<\/p>(?:\s*<br\s*\/?>)*\s*<p>/gi, "</p><p>")
+    .replace(/(<br\s*\/?>\s*){2,}/gi, "</p><p>");
+  if (!clean.replace(/<[^>]*>|[.\s]/g, "")) return null;
+  const end = clean.indexOf("</p>") + 4;
+  const more =
+    end > 3 &&
+    clean
+      .slice(end)
+      .replace(/<[^>]*>/g, "")
+      .trim();
+  return (
+    <div className="prose">
+      <h2 className="eyebrow">Design narrative</h2>
+      <div
+        dangerouslySetInnerHTML={{ __html: more ? clean.slice(0, end) : clean }}
+      />
+      {more && (
+        <details>
+          <summary>
+            <span>Read more +</span>
+            <span>Read less −</span>
+          </summary>
+          <div
+            dangerouslySetInnerHTML={{
+              __html: clean.slice(end).replace(/^(\s*<br\s*\/?>)+/i, ""),
+            }}
+          />
+        </details>
+      )}
+    </div>
+  );
+}
+function ProjectDetail({ id }: { id: string }) {
+  const p = data.projects.find((p) => p.id === id)!;
+  const { discipline, type } = classify(p);
+  const title = p.title || "Project " + id;
+  return (
+    <>
+      <h1 className="project-title">{title}</h1>
+      <p className="subtitle">
+        {[discipline, type, p.location].filter(Boolean).join(" / ")}
+      </p>
+      <Photo
+        className="detail-hero"
+        sizes="100vw"
+        loading="eager"
+        src={p.images[0] || p.image}
+        alt={title}
+      />
+      <nav className="case-nav" aria-label="Project sections">
+        {!!p.facts.length && <a href="#overview">Overview</a>}
+        <a href="#gallery">Gallery</a>
+      </nav>
+      {!!p.facts.length && (
+        <section className="detail-copy block" id="overview">
+          <div>
+            <h2 className="eyebrow">Project overview</h2>
+            <dl>
+              {p.facts.map((f) => (
+                <div key={f.label}>
+                  <dt>{f.label}</dt>
+                  <dd>{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <Narrative html={p.html} />
+        </section>
+      )}
+      <section id="gallery">
+        <h2>Gallery</h2>
+        <Gallery images={p.images} title={title} />
+      </section>
+      <RelatedProjects projectId={p.id} />
+    </>
+  );
+}
+export default async function Page({ params }: Props) {
+  const { path } = await params;
+  let [section, id] = path;
+  if (!routes.includes(path.join("/"))) notFound();
+  if (section === "practice") {
+    if (!id) permanentRedirect("/about");
+    if (id === "services") permanentRedirect("/disciplines");
+    if (studio.people.some((p) => p.slug === id && p.profile))
+      permanentRedirect("/people/" + id);
+    section = "people";
+  }
+  let title = "",
+    body;
+  if (section === "projects") {
+    if (id) body = <ProjectDetail id={id} />;
+    else {
+      title = "Spaces for inspiration and meaningful experiences";
+      body = (
+        <Projects
+          projects={data.projects
+            .filter((p) => p.listed && p.title)
+            .map(({ id, title, category, image, location }) => ({
+              id,
+              title,
+              category,
+              image,
+              location,
+            }))}
+        />
+      );
+    }
+  } else if (section === "news" || section === "press") {
+    if (id) {
+      const n = data[section].find((n) => n.slug === id)!;
+      title = n.title;
+      body = (
+        <>
+          <p className="eyebrow">{n.date}</p>
+          <div className="prose" dangerouslySetInnerHTML={{ __html: n.html }} />
+          <Gallery images={n.images} title={title} />
+          <Link href={"/" + section} className="back">
+            ← All {section}
+          </Link>
+        </>
+      );
+    } else {
+      title =
+        section === "news"
+          ? "Notes from our foundry"
+          : "In print. In conversation.";
+      body = <NewsGrid section={section} />;
+    }
+  } else if (section === "about") {
+    title = studio.about.aboutTitle;
+    body = <About />;
+  } else if (section === "disciplines") {
+    title = studio.disciplines.intro;
+    body = <Disciplines />;
+  } else if (section === "people") {
+    if (id) body = <Profile slug={id} />;
+    else {
+      title = studio.peopleTitle;
+      body = <People />;
+    }
+  } else {
+    title = "Let's bring your vision to life, together.";
+    body = <Contact />;
+  }
+  return (
+    <article className={"wrap page " + section}>
+      <p className="label">
+        <Link href={"/" + section}>{section}</Link>
+      </p>
+      {title && <h1>{title}</h1>}
+      {body}
+    </article>
+  );
+}

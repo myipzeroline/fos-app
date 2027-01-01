@@ -1,24 +1,74 @@
-import slides from '@/content/hero-slides.json';
-import {HeroSlideshow} from '@/components/hero-slideshow';
-import {Photo} from '@/components/photo';
-import Link from 'next/link';
-import {Recognition, ProjectEnquiry, Expertise} from '@/components/company';
-import data from '@/content/site.json';
-
+import slides from "@/content/hero-slides.json";
+import { HeroSlideshow } from "@/components/hero-slideshow";
+import { ProjectCard } from "@/components/project-card";
+import { Photo } from "@/components/photo";
+import Link from "next/link";
+import { Expertise, NewsGrid, ProjectEnquiry } from "@/components/company";
+import data from "@/content/site.json";
+import { home, office } from "@/content/studio.json";
 export default function Home() {
-  const featured = ['103', '119', '123', '76'].map(id => data.projects.find(p => p.id === id)!);
-  return <div className="architecture-home">
-    <HeroSlideshow slides={slides}/>
-    <section className="section work-selection" id="selected">
-      <div className="section-top"><div><p className="eyebrow">01 / PORTFOLIO</p><h2>Selected works</h2></div><Link className="text-link" href="/projects">View all projects ({data.projects.length}) ↗</Link></div>
-      <div className="architectural-grid">{featured.map((p,i) => <Link className="architectural-project" href={'/projects/'+p.id} key={p.id}>
-        <div className="project-photo"><Photo sizes="100vw" src={p.image} alt={p.title} loading="lazy" /></div>
-        <div className="project-description"><span className="work-number">{String(i+1).padStart(2,'0')}</span><h3>{p.title}</h3><p>{p.category}<br/>{p.location}</p><span aria-hidden="true">↗</span></div>
-      </Link>)}</div>
-    </section>
-    <div className="section"><Recognition/><Expertise/></div><section className="studio-note section"><p className="eyebrow">02 / THE PRACTICE</p><div><h2>Inventive spaces.<br/>Meaningful experiences.</h2><p>Foundry of Space [FOS] is a Bangkok-based design practice, specialising in architecture, interior and master planning. We aspire to create inventive, inspiring and joyful places for our better world.</p><Link className="text-link" href="/practice">About the practice ↗</Link></div></section>
-    <Link href="/practice" className="studio-image"><Photo src={data.practice.officeImages[0]} alt="Inside the Foundry of Space studio" loading="lazy"/><span>OUR STUDIO / BANGKOK ↗</span></Link>
-    <section className="section"><div className="section-top"><div><p className="eyebrow">03 / JOURNAL</p><h2>From the studio</h2></div><Link href="/news" className="text-link">All news ↗</Link></div><div className="news-grid">{data.news.slice(0,3).map(n=><Link href={'/news/'+n.slug} key={n.slug}><Photo src={n.images[0]} alt={n.title} loading="lazy"/><p className="eyebrow">{n.date}</p><h3>{n.title} ↗</h3></Link>)}</div></section>
-    <div className="section"><ProjectEnquiry/></div>
-  </div>;
+  return (
+    <>
+      <HeroSlideshow slides={slides} />
+      <div className="wrap">
+        <section className="intro">
+          <h2>{home.headline}</h2>
+          <p>{home.intro}</p>
+          <Link href="/about">About FOS →</Link>
+        </section>
+        <section className="block">
+          <div className="row">
+            <h2>Featured Projects</h2>
+            <Link href="/projects">View all projects →</Link>
+          </div>
+          <div className="featured">
+            {home.featured.map((id) => (
+              <ProjectCard
+                featured
+                key={id}
+                project={data.projects.find((p) => p.id === id)!}
+              />
+            ))}
+          </div>
+        </section>
+        <section className="block">
+          <div className="row">
+            <h2>
+              <Link href="/disciplines">Disciplines</Link>
+            </h2>
+            <p>{home.expertise}</p>
+          </div>
+          <Expertise />
+        </section>
+        <section className="block">
+          <h2>
+            <Link href="/about">About</Link>
+          </h2>
+          <div className="about-summary">
+            <h3>
+              Inventive spaces.
+              <br />
+              Meaningful experiences.
+            </h3>
+            <p>{home.about}</p>
+          </div>
+          <div className="office-pair">
+            {office.images.slice(0, 2).map((src) => (
+              <Link href="/people#office" key={src} className="frame">
+                <Photo src={src} alt="Visit the FOS office" />
+              </Link>
+            ))}
+          </div>
+        </section>
+        <section className="block">
+          <div className="row">
+            <h2>News</h2>
+            <Link href="/news">View all news →</Link>
+          </div>
+          <NewsGrid limit={3} />
+        </section>
+        <ProjectEnquiry />
+      </div>
+    </>
+  );
 }

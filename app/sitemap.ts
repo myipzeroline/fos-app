@@ -1,1 +1,4 @@
-import data from '@/content/site.json';export default function sitemap(){return ['', 'projects','practice','practice/services','contact','news','press',...data.projects.map(p=>'projects/'+p.id),...data.news.map(p=>'news/'+p.slug),...data.press.map(p=>'press/'+p.slug),...data.practice.people.map(p=>'practice/'+p.slug)].map(p=>({url:'https://fos.co.th/'+p}))}
+import { routes } from "@/lib/routes";
+export default function sitemap() {
+  return ["", ...routes].map((p) => ({ url: "https://fos.co.th/" + p }));
+}
